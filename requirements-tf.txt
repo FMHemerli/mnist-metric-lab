@@ -1,0 +1,13 @@
+# TensorFlow backend.
+#
+# On NVIDIA (e.g. the RTX 4060 Ti) the standard wheel ships CUDA support:
+#   pip install tensorflow
+#
+# On AMD RDNA4 (RX 9060 XT) TensorFlow GPU support is unreliable: the official
+# wheel is CUDA-only, and the community `tensorflow-rocm` build historically
+# lags well behind on new consumer cards. Expect TensorFlow to run on CPU here.
+# That is fine -- the benchmark records the device it actually used, so a
+# CPU-bound TF run is still a valid (and revealing) data point.
+#
+# Requires a Python interpreter <= 3.12.
+tensorflow

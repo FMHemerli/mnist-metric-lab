@@ -1,0 +1,6 @@
+# Framework-agnostic core: data loading, triplet generation, evaluation, plots.
+# Works on any Python >= 3.10 (including 3.14).
+numpy
+scikit-learn
+matplotlib
+pytest

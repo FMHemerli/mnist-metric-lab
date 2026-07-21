@@ -1,0 +1,14 @@
+.venv/
+.venv-*/
+.pip-tmp/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.idea/
+.ipynb_checkpoints/
+
+# Cached MNIST download and generated artifacts
+data/mnist/
+outputs/*.png
+outputs/*.json

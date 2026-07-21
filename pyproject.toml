@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnist-metric-lab"
+version = "0.1.0"
+description = "MNIST digit classification and triplet-loss metric learning, implemented in both TensorFlow and PyTorch over shared data for a head-to-head benchmark."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+# The deep-learning backends need Python <= 3.12 as of this writing; the shared
+# numpy core (data loading, triplet generation, evaluation) runs on any 3.10+.
+tf = ["tensorflow"]
+torch = ["torch"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
