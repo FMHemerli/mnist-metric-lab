@@ -1,4 +1,4 @@
-<h1 align="center">mnist-metric-lab — Metric Learning in TensorFlow &amp; PyTorch</h1>
+<h1 align="center">Metric Learning in TensorFlow &amp; PyTorch</h1>
 
 <p align="center">
   <em>The same two MNIST problems — digit classification and triplet-loss metric
