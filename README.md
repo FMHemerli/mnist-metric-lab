@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/PyTorch-2.9%20%2B%20ROCm-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch 2.9 ROCm">
   <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow Keras">
-  <img src="https://img.shields.io/badge/License-MIT-2F7A57" alt="MIT License">
+  <img src="https://img.shields.io/badge/License-AGPL_3.0-2F7A57" alt="AGPL-3.0 License">
 </p>
 
 <p align="center">
@@ -176,4 +176,8 @@ follows the pattern in the official Keras documentation.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [`LICENSE`](LICENSE).
+
+Copyright (C) 2026 Flávio Manoel Santos Hemerli
+
+You may use, modify and redistribute this code, including commercially, but any derivative work — including software you run as a networked service — must be released as open source under the same AGPL-3.0 terms.
